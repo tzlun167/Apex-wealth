@@ -823,7 +823,8 @@ body.lang-en .brand__zh {
 body.lang-en .brand__zh { font-size: 1.02rem; }
 body.lang-en .brand__en { font-size: 0.58rem; letter-spacing: 0.26em; }
 
-/* 中文主標作為副題出現時 */
+/* 英文版 hero 不再使用中文副標（2026-12-07 改為全英文化）。
+   若日後要恢復中文副題，樣式如下：
 .hero__zh-sub {
   font-family: var(--serif-zh);
   font-size: clamp(0.88rem, 1.5vw, 1.05rem);
@@ -831,6 +832,7 @@ body.lang-en .brand__en { font-size: 0.58rem; letter-spacing: 0.26em; }
   color: var(--gold-light);
   margin: 0 0 3rem;
 }
+*/
 
 /* 英文版標題字距（中文標題用寬字距，英文不宜） */
 body.lang-en .display,
