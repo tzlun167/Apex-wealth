@@ -105,33 +105,20 @@ h1, h2, h3, h4 {
   line-height: 1.6;
 }
 
-.en {
-  font-family: var(--serif-en);
-  font-weight: 400;
-  letter-spacing: 0.22em;
-  font-size: 0.82em;
-}
-
+/* 2026-12-07 中文版改為全中文：.en / .eyebrow 已無引用。
+   英文版不用這兩個 class（英文頁直接寫文字，不加 eyebrow 裝飾）。
+   原樣式保留供日後恢復：
+.en { font-family: var(--serif-en); font-weight: 400; letter-spacing: 0.22em; font-size: 0.82em; }
 .eyebrow {
-  font-family: var(--serif-en);
-  font-size: 0.72rem;
-  letter-spacing: 0.42em;
-  text-transform: uppercase;
-  color: var(--gold);
-  margin: 0 0 1.6rem;
-  display: flex;
-  align-items: center;
-  gap: 1rem;
+  font-family: var(--serif-en); font-size: 0.72rem; letter-spacing: 0.42em;
+  text-transform: uppercase; color: var(--gold); margin: 0 0 1.6rem;
+  display: flex; align-items: center; gap: 1rem;
 }
-.eyebrow::after {
-  content: "";
-  flex: 1;
-  height: 1px;
-  max-width: 90px;
-  background: linear-gradient(90deg, var(--hairline), transparent);
-}
+.eyebrow::after { content: ""; flex: 1; height: 1px; max-width: 90px;
+  background: linear-gradient(90deg, var(--hairline), transparent); }
 .eyebrow--center { justify-content: center; }
 .eyebrow--center::after { display: none; }
+*/
 
 .display {
   font-size: clamp(2.1rem, 5.2vw, 4.6rem);
@@ -386,13 +373,10 @@ h1, h2, h3, h4 {
 }
 .hero__slogan .line { display: block; }
 
-.hero__en {
-  font-family: var(--serif-en);
-  font-size: clamp(0.8rem, 1.35vw, 1.02rem);
-  letter-spacing: 0.3em;
-  color: var(--gold-light);
-  margin: 0 0 3.4rem;
-}
+/* 2026-12-07 中文版移除英文副標，.hero__en 已無引用。原樣式：
+.hero__en { font-family: var(--serif-en); font-size: clamp(0.8rem, 1.35vw, 1.02rem);
+  letter-spacing: 0.3em; color: var(--gold-light); margin: 0 0 3.4rem; }
+*/
 
 .hero__meta {
   display: flex;
@@ -477,15 +461,10 @@ h1, h2, h3, h4 {
   letter-spacing: 0.14em;
   line-height: 1.7;
 }
-.service h3 small {
-  display: block;
-  font-family: var(--serif-en);
-  font-size: 0.6rem;
-  letter-spacing: 0.34em;
-  color: var(--muted);
-  margin-top: 0.9rem;
-  text-transform: uppercase;
-}
+/* 2026-12-07 中文版移除服務英文副標，.service h3 small 已無引用。原樣式：
+.service h3 small { display: block; font-family: var(--serif-en); font-size: 0.6rem;
+  letter-spacing: 0.34em; color: var(--muted); margin-top: 0.9rem; text-transform: uppercase; }
+*/
 .service p { margin: 0 0 1.2rem; color: var(--text-soft); font-size: 0.97em; }
 
 .tags {
