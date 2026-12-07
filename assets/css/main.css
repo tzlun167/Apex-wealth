@@ -787,7 +787,8 @@ h1, h2, h3, h4 {
 
 /* --- 13. 語言切換與英文版 ---------------------------------------------- */
 .nav__lang {
-  font-family: var(--serif-en);
+  /* 拉丁字母用 EB Garamond，中文字（中文版的「英文」）回退到思源宋體 */
+  font-family: var(--serif-en), var(--serif-zh);
   font-size: 0.8rem !important;
   letter-spacing: 0.26em !important;
   color: var(--gold) !important;
@@ -796,6 +797,11 @@ h1, h2, h3, h4 {
 }
 .nav__lang::after { display: none; }
 .nav__lang:hover { color: var(--champagne) !important; }
+/* 中文文字用中文字體，字距略收以免兩個字太散 */
+.nav__lang[lang="zh-Hant"] {
+  font-family: var(--serif-zh);
+  letter-spacing: 0.18em !important;
+}
 
 /* 英文版：拉丁文字不需中文那樣寬的行距與字距 */
 body.lang-en {
